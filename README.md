@@ -76,15 +76,9 @@ The evaluation metrics included:
 - F1-score
 - Confusion Matrix
 
-### Performance Comparison
+The models were evaluated using accuracy, precision, recall, F1-score, and confusion matrices. These metrics helped us compare their performance and understand where each model made mistakes.
 
-| Model | Accuracy | Weighted Precision | Weighted Recall | Weighted F1-score |
-|---|---:|---:|---:|---:|
-| Simple RNN | [Add result] | [Add result] | [Add result] | [Add result] |
-| LSTM | [Add result] | [Add result] | [Add result] | [Add result] |
-| TinyBERT | [Add result] | [Add result] | [Add result] | [Add result] |
-
-The confusion matrices and classification reports are included in the project notebook.
+The detailed evaluation results and confusion matrices are available in the project notebook.
 
 ## Streamlit Application
 
@@ -117,7 +111,7 @@ python -m venv venv
 venv\Scripts\activate
 ```
 
-### 3. Install the required libraries
+### 3. Install the required libraries (this might take some time)
 
 ```bash
 pip install -r requirements.txt
@@ -137,7 +131,15 @@ In this project, we explored different deep learning approaches for classifying 
 
 The three models gave us a chance to compare how different architectures deal with text. Simple RNN provides a basic starting point, while LSTM improves on it by being able to remember information over longer sequences. TinyBERT takes a different approach by using attention to understand the context and relationships between words.
 
-Based on our evaluation results, **[Best Performing Model]** achieved the best overall performance, with an accuracy of **[Add accuracy]** and a weighted F1-score of **[Add F1-score]**.
+## Conclusion
+
+In this project, we explored different deep learning approaches for classifying the sentiment of COVID-19 tweets.
+
+We implemented Simple RNN and LSTM models and also experimented with TinyBERT. Comparing these models helped us understand the differences between traditional recurrent networks and transformer-based models.
+
+Simple RNN provides a basic starting point, while LSTM improves its ability to remember information from earlier parts of a sentence. TinyBERT uses attention mechanisms to understand the context and relationships between words.
+
+Overall, this project gave us practical experience with NLP, text preprocessing, model training, evaluation, and deploying trained models through a Streamlit application.
 
 One important thing we noticed is that model performance is not only about the architecture itself. The way text is preprocessed, tokenized, and passed to the model also matters.
 
